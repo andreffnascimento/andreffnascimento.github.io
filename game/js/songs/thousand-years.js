@@ -1,0 +1,1 @@
+G.songs.push({id:"thousand-years",title:"A Thousand Years",artist:"Christina Perri",midi:"thousand-years.mid",sections:[["Intro",1],["Verso",17],["Pr\xe9-refr\xe3o",41],["Refr\xe3o",49]]});

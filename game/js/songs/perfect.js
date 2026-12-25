@@ -1,0 +1,1 @@
+G.songs.push({id:"perfect",title:"Perfect",artist:"Ed Sheeran",midi:"perfect.mid",sections:[["Verso",1],["Pr\xe9-refr\xe3o",9],["Refr\xe3o",17],["Final",25]]});

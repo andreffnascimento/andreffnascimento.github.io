@@ -1,0 +1,1 @@
+G.songs.push({id:"when-i-was-your-man",title:"When I Was Your Man",artist:"Bruno Mars",midi:"when-i-was-your-man.mid",sections:[["Intro",1],["Verso",5],["Pr\xe9-refr\xe3o",13],["Refr\xe3o",17]]});
