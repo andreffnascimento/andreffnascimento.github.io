@@ -61,9 +61,10 @@
   // Gold and special rewards show what they give from the start (a special one's challenge stays
   // secret, all but its name), unless their song is still locked.
   const showsReward = (reward, song) => !isHidden(reward, song) && (reward.size === 'gold' || reward.size === 'special' || isUnlocked(reward));
+  // scores are shown rounded down, so 94.6% never reads as the 95% a reward asks for
   const bestText = (songId) => {
     const best = G.progress.best(songId);
-    return best === undefined ? 'ainda não tocada' : 'recorde ' + Math.round(best) + '%';
+    return best === undefined ? 'ainda não tocada' : 'recorde ' + Math.floor(best) + '%';
   };
 
   // ----- screens and menu -----
@@ -662,8 +663,8 @@
     if (run.completed) finishChime(record !== null && record.unlocked.length > 0);
 
     $('#res-title').textContent = song.title;
-    $('#res-score').textContent = isListening() ? '—' : Math.round(score) + '%';
-    if (record) $('#res-note').textContent = record.newBest ? 'Novo recorde!' : 'Recorde: ' + Math.round(G.progress.best(song.id)) + '%';
+    $('#res-score').textContent = isListening() ? '—' : Math.floor(score) + '%';
+    if (record) $('#res-note').textContent = record.newBest ? 'Novo recorde!' : 'Recorde: ' + Math.floor(G.progress.best(song.id)) + '%';
     else $('#res-note').textContent = (isListening() ? 'Modo Ouvir' : 'Treino') + ': não conta para as recompensas. Para as ganhar, usa o modo Jogar.';
 
     HANDS.forEach((hand, i) => {

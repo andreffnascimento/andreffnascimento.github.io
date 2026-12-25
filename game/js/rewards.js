@@ -29,7 +29,7 @@ window.G = window.G || {};
       goal('score', min + '%', 'Chega a ' + min + '% de pontuação nesta música.', (run) => run.best >= min, {
         measure: (run) => run.score,
         best: 'max',
-        text: (score) => 'O teu recorde nesta música é ' + Math.round(score) + '%.',
+        text: (score) => 'O teu recorde nesta música é ' + Math.floor(score) + '%.',
       }),
     debut: () => goal('debut', 'Estreia', 'Completa a música pela primeira vez.', (run) => run.completed),
     streak: (notes) =>
